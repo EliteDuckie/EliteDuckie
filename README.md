@@ -3,7 +3,7 @@
 - 📍 Currently in **Calgary, AB**
 - 🎓 **Computer Science (Co-op)** student at the **University of Lethbridge** (expected graduation April 2028)
 - 🛡️ Certified **Google IT Support Professional**
-- 🎯 Seeking an **8–16 month co-op / internship starting Winter 2027 or May 2027**
+- 🎯 Seeking an **4–16 month co-op / internship starting Winter 2027 or May 2027**
 
 ### 🛠️ Tech Stack
 
