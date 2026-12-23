@@ -40,7 +40,7 @@
 
 ### 🚀 Top Projects
 
-- **[Tactical Chess Sandbox & Solver](https://github.com/EliteDuckie/Custom-Chess-Sandbox-Tactical-Solver)** ([Live Demo](https://eliteduckie.github.io/Custom-Chess-Sandbox-Tactical-Solver/)): Zero-backend client-side chess engine and solver (`4×4`–`12×12` boards) with **Alpha-Beta pruning**, Zobrist hashing, **Web Workers**, a 5-level point-buy campaign with step-by-step walkthroughs, a minimum-points win/draw solver, and 29 unit tests.
+- **[Tactical Chess Sandbox & Solver](https://github.com/EliteDuckie/Custom-Chess-Sandbox-Tactical-Solver)** ([Live Demo](https://eliteduckie.github.io/Tactical-Chess-Sandbox-Solver/)): Zero-backend client-side chess engine and solver (`4×4`–`12×12` boards) with **Alpha-Beta pruning**, Zobrist hashing, **Web Workers**, a 5-level point-buy campaign with step-by-step walkthroughs, a minimum-points win/draw solver, and 29 unit tests.
 - **[QuantLens](https://github.com/EliteDuckie/QuantLens)**: Full-stack stock and time-series anomaly detection platform combining a **C++17** rolling-statistics/Bollinger-Band engine, **Python FastAPI**, **PostgreSQL** caching, an interactive dashboard, and **Docker Compose**.
 - **[DriveScript](https://github.com/EliteDuckie/DriveScript)**: Custom language interpreter built in **C++14** with lexing, parsing, AST execution, recursion, scoping, `cppcheck`, and Doxygen docs.
 - **[Pathfinding Optimization](https://github.com/EliteDuckie/Bidirectional-Dijkstra-Algorithm)**: Built a Bidirectional Dijkstra’s algorithm in **C++** that achieved a **78x speed increase** over the base model.
